@@ -29,7 +29,7 @@ public class SimpleGame extends JPanel implements ActionListener, KeyListener {
         timer = new Timer(100, this);
         timer.start();}
     public static void main(String[] args) {
-        JFrame frame = new JFrame("Simple Game");
+        JFrame frame = new JFrame("Веселый космос");
         SimpleGame game = new SimpleGame();
         frame.add(game);
         frame.setSize(450, 650);
